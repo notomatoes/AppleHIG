@@ -1,0 +1,13 @@
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local secrets
+.env
+.env.*
+*.pem
+*.p12
+*.key
+
